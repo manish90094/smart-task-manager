@@ -1,0 +1,101 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #111
+}
+
+.app {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0
+}
+
+.task-form input,
+.task-form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd
+}
+
+.task-form button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff
+}
+
+.task-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0
+}
+
+.task .left {
+  display: flex;
+  gap: 12px;
+  align-items: center
+}
+
+.task .meta .title {
+  font-weight: 600
+}
+
+.task.done .title {
+  text-decoration: line-through;
+  color: #999
+}
+
+.urgent {
+  background: #ff4d4f;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  margin-right: 8px
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+  padding: 20px
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  margin-top: 12px;
+  font-size: 13px
+}
